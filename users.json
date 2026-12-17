@@ -1,0 +1,20 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "role": "admin",
+    "active": true,
+    "expiration": "Never",
+    "subscription": "Premium",
+    "created_at": "2024-01-01 00:00:00"
+  },
+  {
+    "username": "light",
+    "password": "light123",
+    "role": "admin",
+    "active": true,
+    "expiration": "Never",
+    "subscription": "Premium",
+    "created_at": "2024-01-01 00:00:00"
+  }
+]
